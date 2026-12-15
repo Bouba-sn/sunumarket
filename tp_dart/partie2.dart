@@ -28,13 +28,13 @@ void main() {
   print(texteNote(note)); // Note : 4.5/5
 
   // Exercice 2.3
-  // ✍️ Quand description vaut null, description!.length compile mais plante à
-  // l'exécution : "Null check operator used on a null value".
+  // Quand description vaut null, description!.length compile mais plante à
+  // l'exécution : "Null check operator used on a null value"
   // On peut utiliser ! sans risque seulement quand on est certain que la valeur
   // n'est pas nulle à cet endroit (par exemple après une vérification que Dart
   // ne peut pas suivre lui-même).
   print(longueurForcee(description)); // sans risque : description a une valeur
 
-  // Pour voir l'erreur, décommentez la ligne suivante :
+  // Pour voir l'erreur, décommentez la ligne suivante
   // print(longueurForcee(null));
 }

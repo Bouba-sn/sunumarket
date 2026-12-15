@@ -1,4 +1,4 @@
-// Partie 5 : Les structures de contrôle
+ // Partie 5 : Les structures de contrôle
 import 'catalogue.dart';
 
 // Exercice 5.1 : badge de prix
